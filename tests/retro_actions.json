@@ -1,0 +1,337 @@
+[
+ {
+  "run": 120
+ },
+ {
+  "snapshot": "01-home"
+ },
+ {
+  "touch": [
+   75,
+   80
+  ]
+ },
+ {
+  "snapshot": "02-music"
+ },
+ {
+  "touch": [
+   75,
+   56
+  ]
+ },
+ {
+  "snapshot": "03-album"
+ },
+ {
+  "touch": [
+   140,
+   34
+  ]
+ },
+ {
+  "snapshot": "04-saved"
+ },
+ {
+  "touch": [
+   75,
+   34
+  ]
+ },
+ {
+  "run": 20
+ },
+ {
+  "snapshot": "05-playing"
+ },
+ {
+  "audio_reset": true
+ },
+ {
+  "run": 70
+ },
+ {
+  "tone": 440
+ },
+ {
+  "snapshot": "06-tone440"
+ },
+ {
+  "run": 100
+ },
+ {
+  "audio_reset": true
+ },
+ {
+  "run": 35
+ },
+ {
+  "tone": 880
+ },
+ {
+  "snapshot": "07-autoadvanced"
+ },
+ {
+  "touch": [
+   100,
+   152
+  ]
+ },
+ {
+  "run": 15
+ },
+ {
+  "audio_reset": true
+ },
+ {
+  "run": 30
+ },
+ {
+  "audio_quiet": true
+ },
+ {
+  "snapshot": "08-paused"
+ },
+ {
+  "touch": [
+   100,
+   152
+  ]
+ },
+ {
+  "run": 20
+ },
+ {
+  "audio_reset": true
+ },
+ {
+  "run": 20
+ },
+ {
+  "tone": 880
+ },
+ {
+  "snapshot": "09-resumed"
+ },
+ {
+  "touch": [
+   178,
+   152
+  ]
+ },
+ {
+  "run": 15
+ },
+ {
+  "audio_reset": true
+ },
+ {
+  "run": 65
+ },
+ {
+  "tone": 660
+ },
+ {
+  "snapshot": "10-m4a"
+ },
+ {
+  "touch": [
+   235,
+   152
+  ]
+ },
+ {
+  "snapshot": "10b-stop-attempt"
+ },
+ {
+  "run": 5
+ },
+ {
+  "audio_reset": true
+ },
+ {
+  "run": 30
+ },
+ {
+  "audio_quiet": true
+ },
+ {
+  "snapshot": "11-stopped"
+ },
+ {
+  "touch": [
+   220,
+   14
+  ]
+ },
+ {
+  "run": 15
+ },
+ {
+  "snapshot": "12-photos-root"
+ },
+ {
+  "touch": [
+   75,
+   102
+  ]
+ },
+ {
+  "run": 20
+ },
+ {
+  "snapshot": "13-photos-list"
+ },
+ {
+  "touch": [
+   75,
+   56
+  ]
+ },
+ {
+  "run": 30
+ },
+ {
+  "snapshot": "14-photopreview"
+ },
+ {
+  "pixel": [
+   52,
+   95,
+   "ed5f4c",
+   35
+  ]
+ },
+ {
+  "pixel": [
+   200,
+   95,
+   "236cbd",
+   35
+  ]
+ },
+ {
+  "touch": [
+   75,
+   80
+  ]
+ },
+ {
+  "run": 30
+ },
+ {
+  "snapshot": "15-pngpreview"
+ },
+ {
+  "pixel": [
+   52,
+   95,
+   "236cbd",
+   35
+  ]
+ },
+ {
+  "pixel": [
+   200,
+   95,
+   "ed5f4c",
+   35
+  ]
+ },
+ {
+  "touch": [
+   80,
+   34
+  ]
+ },
+ {
+  "run": 15
+ },
+ {
+  "snapshot": "16-no-nand-ds-mode"
+ },
+ {
+  "touch": [
+   32,
+   14
+  ]
+ },
+ {
+  "touch": [
+   20,
+   34
+  ]
+ },
+ {
+  "touch": [
+   75,
+   80
+  ]
+ },
+ {
+  "snapshot": "17-broken-folder"
+ },
+ {
+  "touch": [
+   40,
+   177
+  ]
+ },
+ {
+  "touch": [
+   75,
+   34
+  ]
+ },
+ {
+  "run": 100
+ },
+ {
+  "audio_reset": true
+ },
+ {
+  "run": 60
+ },
+ {
+  "audio_quiet": true
+ },
+ {
+  "snapshot": "18-bounded-corrupt-skip"
+ },
+ {
+  "touch": [
+   96,
+   14
+  ]
+ },
+ {
+  "snapshot": "19-saved-list"
+ },
+ {
+  "touch": [
+   50,
+   34
+  ]
+ },
+ {
+  "run": 20
+ },
+ {
+  "audio_reset": true
+ },
+ {
+  "run": 30
+ },
+ {
+  "tone": 440
+ },
+ {
+  "snapshot": "20-saved-playing"
+ },
+ {
+  "press": "START"
+ },
+ {
+  "run": 20
+ }
+]

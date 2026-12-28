@@ -1,0 +1,33 @@
+{
+  "file": "DSiMedia.nds",
+  "sha256": "51817d424f80437cc10d63b50830ae1b8328d7e48b3a932ab4aacb82e3363c86",
+  "bytes": 399360,
+  "unit_code": 2,
+  "header_size": 16384,
+  "nds_rom_size": 399360,
+  "segments": {
+    "ARM9": {
+      "offset": 16384,
+      "size": 332864,
+      "ram": "0x2000000"
+    },
+    "ARM7": {
+      "offset": 349696,
+      "size": 37236,
+      "ram": "0x2380000"
+    },
+    "ARM9i": {
+      "offset": 390144,
+      "size": 732,
+      "ram": "0x2400000"
+    },
+    "ARM7i": {
+      "offset": 391168,
+      "size": 7880,
+      "ram": "0x2e80000"
+    }
+  },
+  "banner": "DSiMedia\nPhotos & Music\nAbdulwahab Fanar",
+  "banner_size": 2112,
+  "result": "All four standard/TWL ARM sections valid and disjoint; banner valid. Not a hardware test."
+}

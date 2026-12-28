@@ -1,0 +1,172 @@
+final
+Action {'run': 120}
+Action {'snapshot': '01-home'}
+Action {'touch': [75, 80]}
+Action {'snapshot': '02-music'}
+Action {'touch': [75, 56]}
+Action {'snapshot': '03-album'}
+Action {'touch': [140, 34]}
+Action {'snapshot': '04-saved'}
+Action {'touch': [75, 34]}
+Action {'run': 20}
+Action {'snapshot': '05-playing'}
+Action {'audio_reset': True}
+Action {'run': 70}
+Action {'tone': 440}
+Audio samples 38294 rms 1940.5926643792793
+Strongest frequency 440.68313573928026
+Action {'snapshot': '06-tone440'}
+Action {'run': 100}
+Action {'audio_reset': True}
+Action {'run': 35}
+Action {'tone': 880}
+Audio samples 19148 rms 2024.9774583719593
+Strongest frequency 881.3202423229579
+Action {'snapshot': '07-autoadvanced'}
+Action {'touch': [100, 152]}
+Action {'run': 15}
+Action {'audio_reset': True}
+Action {'run': 30}
+Action {'audio_quiet': True}
+Audio samples 16412 rms 0.0
+Action {'snapshot': '08-paused'}
+Action {'touch': [100, 152]}
+Action {'run': 20}
+Action {'audio_reset': True}
+Action {'run': 20}
+Action {'tone': 880}
+Audio samples 10941 rms 2024.6522342008136
+Strongest frequency 880.5220729366603
+Action {'snapshot': '09-resumed'}
+Action {'touch': [178, 152]}
+Action {'run': 15}
+Action {'audio_reset': True}
+Action {'run': 65}
+Action {'tone': 660}
+Audio samples 35559 rms 2039.2832374719833
+Strongest frequency 660.7231924407323
+Action {'snapshot': '10-m4a'}
+Action {'touch': [235, 152]}
+Action {'snapshot': '10b-stop-attempt'}
+Action {'run': 5}
+Action {'audio_reset': True}
+Action {'run': 30}
+Action {'audio_quiet': True}
+Audio samples 16412 rms 0.0
+Action {'snapshot': '11-stopped'}
+Action {'touch': [220, 14]}
+Action {'run': 15}
+Action {'snapshot': '12-photos-root'}
+Action {'touch': [75, 102]}
+Action {'run': 20}
+Action {'snapshot': '13-photos-list'}
+Action {'touch': [75, 56]}
+Action {'run': 30}
+Action {'snapshot': '14-photopreview'}
+Action {'pixel': [52, 95, 'ed5f4c', 35]}
+Pixel 52 95 (235, 89, 73) expected (237, 95, 76)
+Action {'pixel': [200, 95, '236cbd', 35]}
+Pixel 200 95 (32, 105, 186) expected (35, 108, 189)
+Action {'touch': [75, 80]}
+Action {'run': 30}
+Action {'snapshot': '15-pngpreview'}
+Action {'pixel': [52, 95, '236cbd', 35]}
+Pixel 52 95 (32, 105, 186) expected (35, 108, 189)
+Action {'pixel': [200, 95, 'ed5f4c', 35]}
+Pixel 200 95 (235, 89, 73) expected (237, 95, 76)
+Action {'touch': [80, 34]}
+Action {'run': 15}
+Action {'snapshot': '16-no-nand-ds-mode'}
+Action {'touch': [32, 14]}
+Action {'touch': [20, 34]}
+Action {'touch': [75, 80]}
+Action {'snapshot': '17-broken-folder'}
+Action {'touch': [40, 177]}
+Action {'touch': [75, 34]}
+Action {'run': 100}
+Action {'audio_reset': True}
+Action {'run': 60}
+Action {'audio_quiet': True}
+Audio samples 32823 rms 0.0
+Action {'snapshot': '18-bounded-corrupt-skip'}
+Action {'touch': [96, 14]}
+Action {'snapshot': '19-saved-list'}
+Action {'touch': [50, 34]}
+Action {'run': 20}
+Action {'audio_reset': True}
+Action {'run': 30}
+Action {'tone': 440}
+Audio samples 16411 rms 1941.0758361176745
+Strongest frequency 441.27280482603135
+Action {'snapshot': '20-saved-playing'}
+Action {'press': 'START'}
+Action {'run': 20}
+Rendered frames: 1207
+
+final-persist
+Action {'run': 120}
+Action {'touch': [96, 14]}
+Action {'snapshot': '21-restored-playlists'}
+Action {'touch': [50, 34]}
+Action {'run': 10}
+Action {'touch': [40, 177]}
+Action {'touch': [40, 177]}
+Action {'run': 130}
+Action {'audio_reset': True}
+Action {'run': 30}
+Action {'tone': 440}
+Audio samples 16412 rms 1940.3475805707494
+Strongest frequency 441.2459176212528
+Action {'snapshot': '22-repeat-one'}
+Action {'touch': [178, 152]}
+Action {'run': 30}
+Action {'audio_reset': True}
+Action {'run': 30}
+Action {'tone': 880}
+Audio samples 16412 rms 2024.1269672446872
+Strongest frequency 880.4952473799659
+Action {'snapshot': '23-repeat-one-manual-next-corrupt-skip'}
+Action {'touch': [115, 177]}
+Action {'run': 15}
+Action {'snapshot': '24-shuffle-retains-current'}
+Action {'audio_reset': True}
+Action {'run': 25}
+Action {'tone': 880}
+Audio samples 13676 rms 2017.705000592809
+Strongest frequency 881.7361801696402
+Action {'touch': [115, 177]}
+Action {'touch': [156, 14]}
+Action {'snapshot': '25-queue'}
+Action {'touch': [75, 125]}
+Action {'run': 20}
+Action {'audio_reset': True}
+Action {'run': 30}
+Action {'tone': 660}
+Audio samples 16411 rms 2033.5365576979725
+Strongest frequency 660.9108524769971
+Action {'touch': [31, 152]}
+Action {'run': 20}
+Action {'audio_reset': True}
+Action {'run': 30}
+Action {'tone': 880}
+Audio samples 16411 rms 2026.385987287403
+Strongest frequency 880.548900127963
+Action {'snapshot': '26-previous'}
+Action {'touch': [40, 177]}
+Action {'touch': [40, 177]}
+Action {'touch': [178, 152]}
+Action {'run': 240}
+Action {'audio_reset': True}
+Action {'run': 35}
+Action {'tone': 440}
+Audio samples 19147 rms 1719.0952655666877
+Strongest frequency 439.8274403300778
+Action {'snapshot': '27-repeat-all-wrap'}
+Action {'touch': [235, 152]}
+Action {'run': 15}
+Action {'audio_reset': True}
+Action {'run': 30}
+Action {'audio_quiet': True}
+Audio samples 16412 rms 0.0
+Action {'press': 'START'}
+Rendered frames: 1049

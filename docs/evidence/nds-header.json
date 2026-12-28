@@ -1,0 +1,30 @@
+{
+  "file": "DSiMedia.nds",
+  "bytes": 399360,
+  "sha256": "51817d424f80437cc10d63b50830ae1b8328d7e48b3a932ab4aacb82e3363c86",
+  "internal_title": "HOMEBREW",
+  "gamecode": "####",
+  "unit_code": 2,
+  "arm_binaries": [
+    {
+      "name": "arm9",
+      "offset": 16384,
+      "size": 332864,
+      "entry": "02000800",
+      "load": "02000000"
+    },
+    {
+      "name": "arm7",
+      "offset": 349696,
+      "size": 37236,
+      "entry": "02380000",
+      "load": "02380000"
+    }
+  ],
+  "banner": {
+    "offset": 387584,
+    "version": "0x1",
+    "english": "DSiMedia\nPhotos & Music\nAbdulwahab Fanar"
+  },
+  "notes": "All checked lengths, offsets, entry addresses, header and banner CRCs valid; not a hardware execution proof."
+}

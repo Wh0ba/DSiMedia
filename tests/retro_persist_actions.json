@@ -1,0 +1,15 @@
+[
+ {"run":120},{"touch":[96,14]},{"snapshot":"21-restored-playlists"},
+ {"touch":[50,34]},{"run":10},{"touch":[40,177]},{"touch":[40,177]},{"run":130},
+ {"audio_reset":true},{"run":30},{"tone":440},{"snapshot":"22-repeat-one"},
+ {"touch":[178,152]},{"run":30},{"audio_reset":true},{"run":30},{"tone":880},{"snapshot":"23-repeat-one-manual-next-corrupt-skip"},
+ {"touch":[115,177]},{"run":15},{"snapshot":"24-shuffle-retains-current"},
+ {"audio_reset":true},{"run":25},{"tone":880},
+ {"touch":[115,177]},{"touch":[156,14]},{"snapshot":"25-queue"},
+ {"touch":[75,125]},{"run":20},{"audio_reset":true},{"run":30},{"tone":660},
+ {"touch":[31,152]},{"run":20},{"audio_reset":true},{"run":30},{"tone":880},{"snapshot":"26-previous"},
+ {"touch":[40,177]},{"touch":[40,177]},{"touch":[178,152]},{"run":240},
+ {"audio_reset":true},{"run":35},{"tone":440},{"snapshot":"27-repeat-all-wrap"},
+ {"touch":[235,152]},{"run":15},{"audio_reset":true},{"run":30},{"audio_quiet":true},
+ {"press":"START"}
+]
